@@ -33,13 +33,13 @@ AWS · Microsoft Azure · Azure Entra ID
 Terraform · AWS CloudFormation · Ansible ·Git · GitLab
 
 **AWS Services**
-EC2 · Systems Manager · IAM · CloudWatch · CloudTrail · AWS Backup · AWS Inspector
+EC2 · S3 · EBS · EFS · RDS · Aurora · DynamoDB · SNS · SQS · EventBridge · IAM · KMS · Secrets Manager · WAF · VPC · Route 53 · CloudFront · ALB/NLB · API Gateway · ECS · EKS
 
 **Containers & Orchestration**
-Docker · Kubernetes · ArgoCD · Rancher · Helm · 
+Docker · Kubernetes · ArgoCD · Rancher · Helm 
 
 **Security & Vulnerability Management**
-Qualys · Wiz · Splunk · Vulnerability Remediation & Management · 
+Qualys · Wiz · Splunk · Vulnerability Remediation & Management · OS Patching · CVE Triage
 
 **Programming & Automation**
 Python · Shell Scripting · REST APIs
