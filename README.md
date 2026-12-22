@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./akshay-ighe-banner.png" alt="Akshay Ighe - Cloud Security and Infrastructure Engineer" width="100%" />
+</p>
+
+---
 # AKSHAY IGHE
 
 ### ☁️ Cloud Security & Infrastructure Engineer
@@ -17,6 +22,7 @@ Building secure, scalable, and automated cloud infrastructure.
   <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Ansible-Automation-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-   <img src="./akshay-ighe-banner.png" alt="Akshay Ighe - Cloud Security and Infrastructure Engineer" width="100%" />
 </p>
+
+
 
