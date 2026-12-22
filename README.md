@@ -30,16 +30,16 @@ Building secure, scalable, and automated cloud infrastructure.
 AWS · Microsoft Azure · Azure Entra ID
 
 **Infrastructure as Code**
-Terraform · AWS CloudFormation · Ansible
+Terraform · AWS CloudFormation · Ansible ·Git · GitLab
 
 **AWS Services**
 EC2 · Systems Manager · IAM · CloudWatch · CloudTrail · AWS Backup · AWS Inspector
 
 **Containers & Orchestration**
-Docker · Kubernetes · ArgoCD · Rancher · Helm · Harbor
+Docker · Kubernetes · ArgoCD · Rancher · Helm · 
 
 **Security & Vulnerability Management**
-Qualys · Wiz · Splunk · Vulnerability Remediation · Security Hardening
+Qualys · Wiz · Splunk · Vulnerability Remediation & Management · 
 
 **Programming & Automation**
 Python · Shell Scripting · REST APIs
@@ -48,7 +48,7 @@ Python · Shell Scripting · REST APIs
 RHEL · Linux · Windows Server
 
 **Monitoring & ITSM**
-Datadog · Splunk · ServiceNow · Jira · GitLab CI/CD
+Datadog · Splunk · ServiceNow · Jira · GitLab CI/CD · CyberArk · Grafana and Prometheus
 
 
 
