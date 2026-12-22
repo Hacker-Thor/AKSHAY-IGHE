@@ -20,7 +20,3 @@ Building secure, scalable, and automated cloud infrastructure.
    <img src="./akshay-ighe-banner.png" alt="Akshay Ighe - Cloud Security and Infrastructure Engineer" width="100%" />
 </p>
 
-
----
----
-
