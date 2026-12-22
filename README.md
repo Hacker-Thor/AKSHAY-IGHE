@@ -69,5 +69,104 @@ Datadog · Splunk · ServiceNow · Jira · GitLab CI/CD · CyberArk · Grafana a
 - Monitor infrastructure, troubleshoot incidents, and perform root cause analysis using **CloudWatch, Splunk, and Datadog**.
 - Support configuration management, CI/CD workflows, and SLA-driven operations using Git, GitLab CI/CD, ServiceNow, and Jira.
 
+---
+
+## 🚀 Featured Projects & Professional Initiatives
+
+### 1. Enterprise Cloud Infrastructure Management
+<text></text>
+**AWS | Microsoft Azure | EC2 | VPC | IAM | CloudWatch**
+
+- Supported large-scale cloud infrastructure operations across **2,500+ servers** and **650+ multi-tenant SaaS environments**.
+- Worked with AWS infrastructure services including EC2, S3, EBS, EFS, RDS, Aurora, DynamoDB, VPC, IAM, and related cloud services.
+- Supported Azure Virtual Machines and Entra ID administration.
+- Contributed to infrastructure reliability, operational support, and cloud resource management.
+
+### 2. Infrastructure Automation & Configuration Management
+
+**Terraform | CloudFormation | Ansible | Python | Shell | GitLab CI/CD**
+
+- Automated infrastructure provisioning and configuration management using Terraform, AWS CloudFormation, and Ansible.
+- Developed Python and Shell scripts to simplify repetitive infrastructure and server administration tasks.
+- Supported configuration consistency and infrastructure change management.
+- Worked with Git and GitLab CI/CD for automation workflows.
+
+### 3. Cloud Security & Vulnerability Remediation
+
+**AWS Security | Qualys | Wiz | AWS Inspector | AWS Systems Manager**
+
+- Performed vulnerability assessments, CVE analysis, prioritization, and remediation.
+- Used Qualys, Wiz, and AWS Inspector to support security assessments.
+- Automated vulnerability remediation and software management using AWS Systems Manager.
+- Supported security hardening, OS patching, and compliance verification.
+- Worked with AWS IAM, KMS, Secrets Manager, and WAF as part of cloud security practices.
+
+### 4. Kubernetes & Multi-Tenant SaaS Operations
+
+**Docker | Kubernetes | Rancher | Helm | ArgoCD | Harbor**
+
+- Supported application releases across **650+ multi-tenant SaaS customer environments**.
+- Worked with Kubernetes-based application deployments and container orchestration.
+- Supported release management using Rancher, Helm, and ArgoCD.
+- Coordinated monthly Harbor container image updates.
+- Supported Windows Server and RHEL patch rollouts with a focus on avoiding unplanned downtime.
+
+### 5. Cloud Monitoring & Infrastructure Operations
+
+**AWS CloudWatch | Splunk | Datadog | Grafana | Prometheus | ServiceNow**
+
+- Monitored cloud infrastructure and investigated operational incidents.
+- Supported troubleshooting, root cause analysis, and incident resolution.
+- Used monitoring platforms to track infrastructure health and operational performance.
+- Managed incident coordination and SLA-driven activities using ServiceNow and Jira.
+
+---
+
+## 🏆 Certifications & Achievements
+
+**Certifications**
+- AWS Certified Cloud Practitioner
+
+**Achievements**
+- Quarterly High-Growth Award
+- Monthly Performance Excellence Award
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering – Computer Engineering**
+
+Pravara Rural Engineering College, Loni  
+Graduation: 2020
+
+---
+
+## 📚 Research Publication
+
+**Information Retrieval of Distributed System by Using Authorized Encryption for Industrial Application**
+
+- Published in International Journal of Research and Analytical Reviews (IJRAR), 2020.
+- Research focused on information retrieval and authorized encryption for industrial applications.
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="mailto:akshayighe40@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Hacker-Thor">
+    <img src="https://img.shields.io/badge/GitHub-Hacker--Thor-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Building Secure Infrastructure. Automating Operations. Enabling Cloud Reliability.</b>
+</p>
+
 
 
