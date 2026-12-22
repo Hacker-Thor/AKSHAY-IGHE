@@ -22,5 +22,33 @@ Building secure, scalable, and automated cloud infrastructure.
   <img src="https://img.shields.io/badge/Ansible-Automation-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
 </p>
 
+---
+
+## 🛠️ Technical Skills
+
+**Cloud Platforms**
+AWS · Microsoft Azure · Azure Entra ID
+
+**Infrastructure as Code**
+Terraform · AWS CloudFormation · Ansible
+
+**AWS Services**
+EC2 · Systems Manager · IAM · CloudWatch · CloudTrail · AWS Backup · AWS Inspector
+
+**Containers & Orchestration**
+Docker · Kubernetes · ArgoCD · Rancher · Helm · Harbor
+
+**Security & Vulnerability Management**
+Qualys · Wiz · Splunk · Vulnerability Remediation · Security Hardening
+
+**Programming & Automation**
+Python · Shell Scripting · REST APIs
+
+**Operating Systems**
+RHEL · Linux · Windows Server
+
+**Monitoring & ITSM**
+Datadog · Splunk · ServiceNow · Jira · GitLab CI/CD
+
 
 
