@@ -50,5 +50,24 @@ RHEL · Linux · Windows Server
 **Monitoring & ITSM**
 Datadog · Splunk · ServiceNow · Jira · GitLab CI/CD · CyberArk · Grafana and Prometheus
 
+---
+
+## 💼 Professional Experience
+
+**Cloud Security & Infrastructure Consultant**  
+*January 2022 – Present*
+
+- Support and manage cloud infrastructure operations across **2,500+ servers** and **650+ multi-tenant SaaS environments**.
+- Work with AWS services including **EC2, S3, EBS, EFS, RDS, Aurora, DynamoDB, SNS, SQS, EventBridge, IAM, KMS, Secrets Manager, WAF, VPC, Route 53, CloudFront, ALB/NLB, API Gateway, ECS, and EKS**.
+- Support Microsoft Azure infrastructure, including Azure Virtual Machines and Entra ID.
+- Automate infrastructure provisioning and configuration management using **Terraform, AWS CloudFormation, and Ansible**.
+- Develop Python and Shell scripts to automate cloud operations and server administration.
+- Perform vulnerability assessment, CVE analysis, prioritization, and remediation using **Qualys, Wiz, and AWS Inspector**.
+- Automate security remediation, software management, and server administration using AWS Systems Manager.
+- Coordinate Windows Server and RHEL patching, security updates, and compliance verification.
+- Support containerized application deployments and releases using **Docker, Kubernetes, Rancher, Helm, and ArgoCD**.
+- Monitor infrastructure, troubleshoot incidents, and perform root cause analysis using **CloudWatch, Splunk, and Datadog**.
+- Support configuration management, CI/CD workflows, and SLA-driven operations using Git, GitLab CI/CD, ServiceNow, and Jira.
+
 
 
